@@ -1,0 +1,6 @@
+import { CreditCard, Receipt, ShieldCheck, Wallet } from "lucide-react";
+import { ModulePage } from "@/components/dashboard/module-page";
+
+export default function PaymentsPage() {
+  return <ModulePage title="Payments" description="Review consultation invoices, payment attempts, refunds, and secure SSLCommerz transaction status." stats={[{ label: "Paid invoices", value: "0", helper: "Completed appointment payments.", icon: Receipt }, { label: "Unpaid", value: "0", helper: "Appointments awaiting payment.", icon: Wallet }, { label: "Refunds", value: "0", helper: "Refund requests and reversals.", icon: CreditCard }, { label: "Secured", value: "SSL", helper: "Payment gateway integration ready.", icon: ShieldCheck }]} actions={[{ title: "View appointments", description: "Open appointment list to retry unpaid payments.", href: "/dashboard/appointments" }, { title: "Book doctor", description: "Create a new payable consultation.", href: "/explore" }, { title: "Support", description: "Get help with failed or duplicate payments.", href: "/dashboard/support" }]} rows={[{ title: "Payment history", description: "Live transaction data will appear after backend connection.", status: "Ready" }]} />;
+}

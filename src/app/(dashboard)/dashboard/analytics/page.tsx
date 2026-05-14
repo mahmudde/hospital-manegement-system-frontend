@@ -1,0 +1,6 @@
+import { Activity, CalendarCheck, ChartNoAxesCombined, CreditCard } from "lucide-react";
+import { ModulePage } from "@/components/dashboard/module-page";
+
+export default function AnalyticsPage() {
+  return <ModulePage title="Analytics" description="Track platform growth, appointment trends, payment performance, support workload, and care delivery metrics." stats={[{ label: "Activity", value: "0", helper: "Platform events tracked.", icon: Activity }, { label: "Appointments", value: "0", helper: "Booking trend metric.", icon: CalendarCheck }, { label: "Payments", value: "৳0", helper: "Revenue trend metric.", icon: CreditCard }, { label: "Charts", value: "Ready", helper: "Recharts integration dependency installed.", icon: ChartNoAxesCombined }]} actions={[{ title: "Appointments", description: "Review appointment operation data.", href: "/dashboard/admin/appointments" }, { title: "Payments", description: "Review payment operation data.", href: "/dashboard/admin/payments" }, { title: "Users", description: "Review user growth data.", href: "/dashboard/admin/users" }]} rows={[{ title: "Analytics panels", description: "Charts and date-range filters will connect to analytics endpoints.", status: "Ready" }]} />;
+}

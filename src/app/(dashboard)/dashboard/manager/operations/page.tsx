@@ -1,0 +1,6 @@
+import { ClipboardCheck, Headphones, Stethoscope, UsersRound } from "lucide-react";
+import { ModulePage } from "@/components/dashboard/module-page";
+
+export default function ManagerOperationsPage() {
+  return <ModulePage title="Manager operations" description="Coordinate patient service workflows, appointment queues, doctor availability, support handoffs, and operational follow-ups." stats={[{ label: "Queues", value: "0", helper: "Operational queues requiring review.", icon: ClipboardCheck }, { label: "Patients", value: "0", helper: "Patient service interactions.", icon: UsersRound }, { label: "Doctors", value: "0", helper: "Availability coordination items.", icon: Stethoscope }, { label: "Support", value: "0", helper: "Support handoffs and escalations.", icon: Headphones }]} actions={[{ title: "Appointments", description: "Coordinate appointment operations.", href: "/dashboard/admin/appointments" }, { title: "Support", description: "Manage support conversations.", href: "/dashboard/support" }, { title: "Doctors", description: "Check doctor availability and workload.", href: "/dashboard/admin/doctors" }]} rows={[{ title: "Operations workbench", description: "Manager task queues, assignments, and follow-up workflows will appear here.", status: "Ready" }]} />;
+}

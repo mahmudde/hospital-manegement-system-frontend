@@ -1,0 +1,6 @@
+import { CalendarPlus, Clock3, Repeat, ToggleRight } from "lucide-react";
+import { ModulePage } from "@/components/dashboard/module-page";
+
+export default function DoctorSchedulePage() {
+  return <ModulePage title="Doctor schedule" description="Manage availability slots, consultation windows, online/in-person capacity, and recurring schedules." stats={[{ label: "Available slots", value: "0", helper: "Open appointment slots.", icon: CalendarPlus }, { label: "Booked", value: "0", helper: "Slots already reserved.", icon: Clock3 }, { label: "Recurring", value: "0", helper: "Weekly schedule templates.", icon: Repeat }, { label: "Status", value: "Active", helper: "Availability toggle foundation.", icon: ToggleRight }]} actions={[{ title: "Appointments", description: "Review schedule demand.", href: "/dashboard/doctor/appointments" }, { title: "Settings", description: "Configure profile and consultation rules.", href: "/dashboard/settings" }, { title: "Support", description: "Request schedule operations help.", href: "/dashboard/support" }]} rows={[{ title: "Availability builder", description: "Slot creation, editing, and cancellation controls will connect to schedule endpoints.", status: "Ready" }]} />;
+}

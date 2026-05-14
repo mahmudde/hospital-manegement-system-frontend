@@ -1,0 +1,6 @@
+import { BadgeDollarSign, CreditCard, ReceiptText, RefreshCcw } from "lucide-react";
+import { ModulePage } from "@/components/dashboard/module-page";
+
+export default function AdminPaymentsPage() {
+  return <ModulePage title="Payment operations" description="Monitor gateway sessions, appointment payments, refunds, failed attempts, and reconciliation signals." stats={[{ label: "Revenue", value: "৳0", helper: "Confirmed appointment payments.", icon: BadgeDollarSign }, { label: "Transactions", value: "0", helper: "Gateway transaction records.", icon: CreditCard }, { label: "Invoices", value: "0", helper: "Generated appointment invoices.", icon: ReceiptText }, { label: "Refunds", value: "0", helper: "Refund requests and reversals.", icon: RefreshCcw }]} actions={[{ title: "Appointments", description: "Audit payment-linked appointments.", href: "/dashboard/admin/appointments" }, { title: "Support", description: "Resolve failed payment tickets.", href: "/dashboard/support" }, { title: "Settings", description: "Configure payment policies.", href: "/dashboard/settings" }]} rows={[{ title: "Payment ledger", description: "Transactions, statuses, gateway references, and refund actions will appear here.", status: "Ready" }]} />;
+}
